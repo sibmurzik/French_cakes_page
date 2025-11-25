@@ -1,0 +1,518 @@
+@media screen and (max-width: 1220px) {
+    .slick-next{
+        right: 20px;
+
+    }
+
+    .slick-prev{
+        left: 20px;
+
+
+    }
+    .slider-container {
+        overflow: hidden;
+    }
+}
+
+
+
+@media screen and (max-width: 1050px) {
+    /*common-info section*/
+    .common-info__picture {
+        top: 170px;
+    }
+
+    .common-info__container {
+        padding-bottom: 208px;
+        padding-top: 69px;
+    }
+
+    .common-info__description {
+        padding: 0;
+    }
+
+
+    /*advantages*/
+    .advantages__main_picture {
+        width: 100%;
+        height:  auto;
+
+    }
+    .advantages__title {
+        grid-column: 1/5;
+        grid-row: 1/2;
+        max-width: 100%;
+        text-align: center;
+    }
+
+}
+
+@media screen  and (max-width: 1010px) {
+    /*Product order */
+    .pile-of-cakes {
+        width: 352px;
+        height: 499px;
+    }
+}
+
+@media screen  and (max-width: 965px) {
+    .product-order__container {
+        padding-top: 120px;
+        justify-content: flex-start;
+    }
+
+    .cake_order-form {
+        width: 500px;
+        padding-left: 19px;
+    }
+
+    .pile-of-cakes {
+        left: unset;
+        right: 19px;
+        top: 358px;
+    }
+
+    .big-berry {
+        left:372px;
+        top:343px;
+    }
+
+    .small-berry {
+        right: 110px;
+        bottom: 503px;
+    }
+
+    .cake_order_title {
+        padding-bottom: 41px;
+    }
+
+    .cake_order__label {
+        padding-bottom: 20px;
+    }
+
+}
+
+
+@media screen and (max-width: 900px) {
+    .products-select__title {
+        padding-bottom: 75px;
+    }
+
+    .slick-next{
+        right: 30px;
+
+    }
+
+    .slick-prev{
+        left: 30px;
+
+
+    }
+}
+
+@media screen  and (max-width: 767px) {
+    .container {
+        max-width: 728px;
+    }
+
+    /*header*/
+    .header__container {
+        justify-content: center;
+        position: relative;
+
+    }
+
+    .header__phone-number {
+        display: none;
+    }
+
+    .header_logo {
+        position: absolute;
+        left: 0;
+
+    }
+
+    /*common-info section*/
+    .common-info__picture {
+        top: 281px;
+
+
+    }
+
+    @media screen and (max-width: 660px) {
+        .products-select__title {
+            padding-bottom: 55px;
+        }
+
+        .slick-next{
+            right: 25px;
+
+        }
+
+        .slick-prev{
+            left: 25px;
+
+
+        }
+    }
+
+
+
+    .common-info__container {
+        padding-bottom: 420px;
+    }
+
+    /*advantages*/
+    .advantages__container {
+        grid-template-columns:  1fr 1fr;
+        grid-template-rows: repeat(3, min-content);
+        grid-auto-rows: min-content;
+        align-items: flex-start;
+        justify-items: center;
+        column-gap: 60px;
+        row-gap: 85px;
+
+    }
+
+    .advantages__title {
+        grid-column: 1/3;
+        grid-row: 1;
+        max-width: 534px;
+        padding: 0;
+
+    }
+    .advantages__recipe {
+        grid-column: 1/3;
+        grid-row: 2;
+        max-width: 610px;
+        height: auto;
+        text-align: center;
+        margin-top: -20px;
+        margin-bottom: -44px;
+    }
+
+    .advantages__main_picture {
+        grid-column: 1/3;
+        grid-row: 3;
+        max-width: 302px;
+        height: auto;
+        justify-self:  center;
+    }
+
+    .card-4 {
+        justify-self:  center;
+        max-width: 215px;
+    }
+
+    .advantages_feature{
+        text-align: center;
+    }
+    .advantages__card {
+        align-items: center;
+    }
+    .advantages__text {
+        text-align: center;
+    }
+
+
+
+
+}
+
+@media screen  and (max-width: 740px) {
+
+    /*header*/
+    .header__container {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .header_logo {
+        position: unset;
+
+    }
+}
+
+@media screen  and (max-width: 690px) {
+    /*common-info section*/
+    .common-info__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 38px;
+        padding: 54px 0 43px 0;
+
+    }
+
+    .common-info__description {
+        align-items: center;
+        gap: 39px;
+    }
+
+    .common-info_picture-holder {
+        position: static;
+        width: 70%;
+        height: auto;
+
+
+
+    }
+    .common-info__picture {
+        position: relative;
+        width: 100%;
+        height:  100%;
+        top: 0;
+        left: 0;
+
+    }
+
+    .common-info__title {
+        font-size: 32px;
+        line-height: 40px;
+        padding: 0;
+        text-align: center;
+        max-width: 371px;
+    }
+    .common-info__text {
+        font-size: 16px;
+        line-height: 23px;
+        text-align: center;
+    }
+}
+
+
+@media screen  and (max-width: 650px) {
+    /*Product order */
+    .pile-of-cakes {
+        display: none;
+    }
+    .small-berry {
+        display: none;
+    }
+    .big-berry {
+        left: unset;
+        right: 15px;
+        top:230px;
+    }
+}
+
+@media screen  and (max-width: 540px) {
+    /*Product selection*/
+    .product-select {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .products-select__title{
+        font-size: 30px;
+        padding-bottom: 144px;
+    }
+
+    /*Footer*/
+    .for_big_screen {
+        display: none;
+    }
+
+    .for_phone {
+        display: block;
+    }
+    .footer__container {
+        padding: 49px 15px;
+        flex-direction:  column;
+        align-items:  center;
+        justify-content: center;
+        gap:39px ;
+    }
+
+    .footer__logo_rights {
+        order: 1;
+    }
+
+    .footer__phone-number {
+        order: 2;
+    }
+
+    .instagram {
+        order: 3;
+    }
+
+    .footer__rights {
+        order: 4;
+    }
+
+
+}
+
+
+@media screen  and (max-width: 499px)  {
+    /*advantages*/
+    .advantages {
+        padding-top: 100px;
+        padding-bottom: 97px;
+    }
+
+    .advantages__container {
+        padding: 0;
+        column-gap: 10px;
+        row-gap: 41px;
+    }
+
+    .advantages__title {
+        font-size: 30px;
+        line-height: 35px;
+    }
+
+    .advantages__recipe {
+        margin-top: -2px;
+        margin-bottom: 20px;
+        font-size: 16px;
+        line-height: 23px;
+
+    }
+
+    .advantages__main_picture {
+        width : 302px;
+        height: auto;
+        margin-bottom: 19px;
+    }
+
+    .advantages_feature {
+        font-size: 18px;
+    }
+
+    .advantages__text {
+        font-size: 13px;
+        line-height: 18px;
+    }
+
+
+
+}
+
+
+@media screen  and (max-width: 445px) {
+    /*Product order */
+    .product-order__container {
+        justify-content:  center;
+        padding-top: 99px;
+        padding-bottom: 77px;
+    }
+
+    .cake_order-form {
+        padding: 0 15px;
+    }
+
+    .cake_order_title {
+        font-size: 30px;
+
+    }
+
+    .cake_order_text {
+        font-size: 16px;
+        padding-bottom: 58px;
+        max-width: 315px;
+    }
+
+    .cake_order__input {
+        align-self: center;
+        width: 344px;
+
+    }
+
+    .cake-order__button {
+        align-self: center;
+        width: 344px;
+    }
+
+
+
+}
+
+
+@media screen  and (max-width: 374px) {
+    .container {
+        max-width: 345px;
+    }
+
+    /*header*/
+    .header__container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 4px;
+    }
+
+    .header__nav {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        top: 0;
+        left: 0;
+        background: #000000c9;
+        display: none;
+        z-index: 999;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        margin: 0 auto;
+    }
+
+    .nav-menu__item {
+        margin: 15px 0;
+    }
+
+    .header__burger-menu {
+        display: block;
+    }
+
+    .header__nav.open {
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-menu__close {
+        display: block;
+        width: 24px;
+        height: 24px;
+        fill: #f9d7a8;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+
+    }
+
+    /*common-info section*/
+
+    .common-info_picture-holder {
+        width: 250px;
+        height: 207px;
+    }
+
+    /*Product order */
+    .cake_order__input {
+        align-self: center;
+        width: 90%;
+
+    }
+
+    .cake-order__button {
+        align-self: center;
+        width: 90%;
+    }
+
+    .nav-menu__item {
+        font-weight: bold;
+        font-size: 24px;
+    }
+
+
+
+
+
+}
